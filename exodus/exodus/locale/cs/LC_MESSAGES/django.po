@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: exodus-privacy\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-23 16:39+0000\n"
-"PO-Revision-Date: 2025-07-27 13:00\n"
+"PO-Revision-Date: 2026-12-19 11:33\n"
 "Last-Translator: \n"
 "Language-Team: Czech\n"
 "Language: cs_CZ\n"
@@ -75,7 +75,7 @@ msgstr "Získání podrobností aplikace: úspěšné"
 
 #: exodus/core/apk.py:191
 msgid "Tracker analysis: success"
-msgstr "Analýza slídiče: úspěšné"
+msgstr "Analýza sledovacího prvku: úspěšné"
 
 #: exodus/core/apk.py:244
 msgid "Static analysis complete"
@@ -96,7 +96,7 @@ msgstr "Hlášení"
 #: web/templates/base/base.html:52 web/templates/base/base.html:69
 #: web/templates/base/trackers.html:7 web/templates/base/trackers.html:8
 msgid "Trackers"
-msgstr "Slídiče"
+msgstr "Sledovací prvky"
 
 #: men_customization/templates/base/base.html:47
 #: men_customization/templates/base/home.html:29
@@ -129,12 +129,12 @@ msgstr "Odhlásit se"
 #: men_customization/templates/base/home.html:19
 #: web/templates/base/home.html:24
 msgid "εxodus analyzes Android applications in order to <b>list the embedded trackers.</b>"
-msgstr "εxodus analyzuje Android aplikace, aby mohl <b>zobrazit seznam vložených slídičů.</b>"
+msgstr "εxodus analyzuje Android aplikace, aby mohl <b>zobrazit seznam vložených sledovacích prvků.</b>"
 
 #: men_customization/templates/base/home.html:21
 #: web/templates/base/home.html:26
 msgid "A tracker is a piece of software <b>meant to collect data about you or your usages.</b> So, εxodus reports tell you what are the ingredients of the cake."
-msgstr "Slídič je část softwaru, <b>který má shromažďovat data o vás nebo o vašem používání.</b> Hlášení εxodus vám řeknou, jaké jsou složky aplikace."
+msgstr "Sledovací prvek je část softwaru, <b>který má shromažďovat data o vás nebo o vašem používání.</b> Hlášení εxodus vám řeknou, jaké jsou složky aplikace."
 
 #: men_customization/templates/base/home.html:23
 #: web/templates/base/home.html:28
@@ -144,7 +144,7 @@ msgstr "εxodus nedekompiluje aplikace, jeho metoda analýzy je legální."
 #: men_customization/templates/base/home.html:30
 #: web/templates/base/home.html:35
 msgid "What is a tracker? And a permission? Are there any alternatives to protect yourself?"
-msgstr "Co je to slídič? A oprávnění? Existují nějaké alternativy, jak se chránit?"
+msgstr "Co je to sledovací prvek? A oprávnění? Existují nějaké alternativy, jak se chránit?"
 
 #: men_customization/templates/base/home.html:38
 #: web/templates/base/home.html:43
@@ -175,7 +175,7 @@ msgstr "Platforma pro audit soukromí aplikací pro Android"
 #: web/templates/base/next.html:5 web/templates/base/next.html:6
 #: web/templates/base/next.html:22
 msgid "We know it is not easy to find alternatives in order to escape trackers within our apps. We prepared a list of tools and things you can do to better manage your privacy on your smartphone."
-msgstr "Víme, že není snadné najít alternativy, jak se vyhnout slídičům v aplikacích. Připravili jsme seznam nástrojů a věcí, které můžete udělat pro lepší správu svého soukromí v telefonu."
+msgstr "Víme, že není snadné najít alternativy, jak se vyhnout sledovacím prvkům v aplikacích. Připravili jsme seznam nástrojů a věcí, které můžete udělat pro lepší správu svého soukromí v telefonu."
 
 #: web/templates/base/next.html:7 web/templates/base/next.html:8
 #: web/templates/base/next.html:14 web/templates/base/understand.html:59
@@ -192,7 +192,7 @@ msgstr "Když si přejete nainstalovat aplikaci, nebo když aplikace požaduje o
 
 #: web/templates/base/next.html:31
 msgid "how many trackers does it contain and what permissions does it ask for?"
-msgstr "kolik slídičů aplikace obsahuje a na jaká oprávnění se ptá?"
+msgstr "kolik sledovacích prvků aplikace obsahuje a na jaká oprávnění se ptá?"
 
 #: web/templates/base/next.html:32
 msgid "do I want or need to install it?"
@@ -208,7 +208,7 @@ msgstr "Rozhodnutí je na vás, ale pokud zohledníte každodenní používání
 
 #: web/templates/base/next.html:39
 msgid "You could also contact the people who offer you the application if you consider it to be too intrusive and ask them some explanations on the presence of trackers and permission requests."
-msgstr "Můžete také kontaktovat vývojáře, kteří vám aplikaci nabízejí, pokud ji považujete za příliš rušivou, a požádat je o vysvětlení přítomnosti slídičů a žádostí o povolení."
+msgstr "Můžete také kontaktovat vývojáře, kteří vám aplikaci nabízejí, pokud ji považujete za příliš rušivou, a požádat je o vysvětlení přítomnosti sledovacíxh prvků a žádostí o oprávnění."
 
 #: web/templates/base/next.html:43
 msgid "Favour free software"
@@ -393,11 +393,11 @@ msgstr "V závislosti na telefonu a operačním systému je možné některá z 
 
 #: web/templates/base/trackers.html:5 web/templates/base/trackers.html:6
 msgid "What is a tracker? Are all trackers created equal? Who puts these trackers in?"
-msgstr "Co je to slídič? Jsou všechny slídiče stejné? Kdo je vkládá?"
+msgstr "Co je to sledovací prvek? Jsou všechny stejné? Kdo je vkládá?"
 
 #: web/templates/base/trackers.html:14 web/templates/base/understand.html:25
 msgid "Trackers "
-msgstr "Slídiče "
+msgstr "Sledovací prvky "
 
 #: web/templates/base/trackers.html:22
 msgid "This page is mostly a rework of <a target='_blank' rel='noreferrer' href='https://esther.codes/exodus-et-les-pisteurs'>this article</a>, published under CC-BY-NC license."
@@ -405,7 +405,7 @@ msgstr "Tato stránka je z větší části přepracováním <a target='_blank' 
 
 #: web/templates/base/trackers.html:26
 msgid "What is a tracker?"
-msgstr "Co je to slídič?"
+msgstr "Co je to sledovací prvek?"
 
 #: web/templates/base/trackers.html:31 web/templates/base/trackers.html:43
 #: web/templates/base/trackers.html:75
@@ -414,43 +414,43 @@ msgstr "Podívejte se na video na Youtube"
 
 #: web/templates/base/trackers.html:34
 msgid "A tracker is a piece of software whose task is to gather information on the person using the application, on how they use it, or on the smartphone being used. A tracker is usually distributed by companies as a SDK (Software Development Kit), a sort of ready-made toolkit, aiming to make it easier for application developers. To be noted : 'open source' trackers exist, their code is available and open to everyone."
-msgstr "Slídič je část software, jehož úkolem je shromažďovat informace o osobě, která aplikaci používá, o tom, jak ji používá, nebo o používaném telefonu. Slídič je obvykle distribuován společnostmi jako SDK (Software Development Kit), tedy jakási hotová sada nástrojů, která má vývojářům aplikací usnadnit práci. Je třeba poznamenat, že existují \"open source\" slídiče, jejichž kód je dostupný a otevřený všem."
+msgstr "Sledovací prvek je část softwaru, jehož úkolem je shromažďovat informace o osobě, která aplikaci používá, o tom, jak ji používá, nebo o používaném telefonu. Sledovací prvek je obvykle distribuován společnostmi jako SDK (Software Development Kit), tedy jakási hotová sada nástrojů, která má vývojářům aplikací usnadnit práci. Je třeba poznamenat, že existují \"open source\" sledovací prvky, jejichž kód je dostupný a otevřený všem."
 
 #: web/templates/base/trackers.html:38
 msgid "Are all trackers created equal?"
-msgstr "Jsou všechny slídiče vytvořeny stejně?"
+msgstr "Jsou všechny sledovací prvky vytvořeny stejně?"
 
 #: web/templates/base/trackers.html:46
 msgid "No, all trackers do not have the same function and they can present different levels of (privacy) intrusion."
-msgstr "Ne, všechny slídiče nemají stejnou funkci a mohou představovat různé úrovně narušení (soukromí)."
+msgstr "Ne, všechny sledovací prvky nemají stejnou funkci a mohou představovat různé úrovně narušení (soukromí)."
 
 #: web/templates/base/trackers.html:50
 msgid "<b>Crash reporters:</b> these trackers specialize in reporting application crashes. In other terms, their goal is to notify application developers that an app encountered a problem. As such, information collected at the time the application crashed will allow the developer to correct the bug."
-msgstr "<b>Hlášení o pádech aplikace:</b> tyto slídiče se specializují na hlášení pádů aplikací. Jinými slovy, jejich cílem je upozornit vývojáře aplikací, že se v aplikaci vyskytl problém. Informace shromážděné v okamžiku pádu aplikace tak umožní vývojáři chybu opravit."
+msgstr "<b>Hlášení o pádech aplikace:</b> tyto sledovací prvky se specializují na hlášení pádů aplikací. Jinými slovy, jejich cílem je upozornit vývojáře aplikací, že se v aplikaci vyskytl problém. Informace shromážděné v okamžiku pádu aplikace tak umožní vývojáři chybu opravit."
 
 #: web/templates/base/trackers.html:53
 msgid "<b>Analytics:</b> these trackers are meant to collect data usage and allow the developer to have better knowledge of their audience (for instance, to know what page you visited, or how long you remained on a given area of the page)."
-msgstr "<b>Analytika:</b> tyto slídiče slouží ke shromažďování údajů o používání a umožňují vývojáři lépe poznat své publikum (například zjistit, jakou stránku jste navštívili nebo jak dlouho jste zůstali na dané části stránky)."
+msgstr "<b>Analytika:</b> tyto sledovací prvky slouží ke shromažďování údajů o používání a umožňují vývojáři lépe poznat své publikum (například zjistit, jakou stránku jste navštívili nebo jak dlouho jste zůstali na dané části stránky)."
 
 #: web/templates/base/trackers.html:56
 msgid "<b>Profiling:</b> these trackers' goal is to gather as much information as possible on the application user in order to build a virtual profile. To this effect, the tracker will for instance focus on the browsing history, or on the list of installed applications, and so on."
-msgstr "<b>Profil:</b> cílem těchto slídičů je shromáždit co nejvíce informací o uživateli aplikace a vytvořit tak jeho virtuální profil. Za tímto účelem se slídič zaměří například na historii procházení nebo na seznam nainstalovaných aplikací atd."
+msgstr "<b>Profil:</b> cílem těchto sledovacích prvků je shromáždit co nejvíce informací o uživateli aplikace a vytvořit tak jeho virtuální profil. Za tímto účelem se sledovací prvek zaměří například na historii procházení nebo na seznam nainstalovaných aplikací atd."
 
 #: web/templates/base/trackers.html:59
 msgid "<b>Identification:</b> these trackers are responsible for determining your digital identity. This identity may refer to an official identity or to abstract identifiers (pseudonym, etc.). The goal will be, for example, to be able to correlate an individual's online and offline activities."
-msgstr "<b>Identifikace:</b> tyto slídiče jsou zodpovědné za určení vaší digitální identity. Tato identita může odkazovat na oficiální identitu nebo na abstraktní identifikátory (pseudonym apod.). Cílem bude například možnost korelovat online a offline aktivity jednotlivce."
+msgstr "<b>Identifikace:</b> tyto sledovací prvky jsou zodpovědné za určení vaší digitální identity. Tato identita může odkazovat na oficiální identitu nebo na abstraktní identifikátory (pseudonym apod.). Cílem bude například možnost korelovat online a offline aktivity jednotlivce."
 
 #: web/templates/base/trackers.html:62
 msgid "<b>Ads:</b> these trackers aim to identify the application user in order to serve them targeted ads. This is only possible and relevant if the user already already has a digital profile established. The goal of the creator of such a tracker is to monetize their application, i.e. to make money by means of advertisement."
-msgstr "<b>Reklamy:</b> cílem těchto slídičů je identifikovat uživatele aplikace a zobrazovat mu cílené reklamy. To je možné a relevantní pouze v případě, že uživatel má již vytvořený digitální profil. Cílem tvůrce takového slídiče je zpeněžit svou aplikaci, tj. vydělat peníze pomocí reklamy."
+msgstr "<b>Reklamy:</b> cílem těchto sledovacích prvků je identifikovat uživatele aplikace a zobrazovat mu cílené reklamy. To je možné a relevantní pouze v případě, že uživatel má již vytvořený digitální profil. Cílem tvůrce takového sledovacího prvku je zpeněžit svou aplikaci, tj. vydělat peníze pomocí reklamy."
 
 #: web/templates/base/trackers.html:65
 msgid "<b>Location:</b> these trackers are designed to determine the geographical location of the mobile device. In order to do so, this type of tracker takes advantage of several sensors: GPS chips, surrounding cellular antennae, wi-fi networks present in the area, nearby Bluetooth beacons, or even specific sounds transmitted by loudspeakers."
-msgstr "<b>Poloha:</b> tyto slídiče jsou navrženy tak, aby určovaly zeměpisnou polohu mobilního zařízení. K tomu tento typ slídičů využívá několik senzorů: GPS čipy, okolní mobilní antény, sítě wi-fi v oblasti, blízké vysílače Bluetooth nebo dokonce specifické zvuky vysílané reproduktory."
+msgstr "<b>Poloha:</b> tyto sledovací prvky jsou navrženy tak, aby určovaly zeměpisnou polohu mobilního zařízení. K tomu tento typ sledovacích prvků využívá několik senzorů: GPS čipy, okolní mobilní antény, sítě wi-fi v oblasti, blízké vysílače Bluetooth nebo dokonce specifické zvuky vysílané reproduktory."
 
 #: web/templates/base/trackers.html:70
 msgid "Who puts these trackers in?"
-msgstr "Kdo tyto slídiče vkládá?"
+msgstr "Kdo tyto sledovací prvky vkládá?"
 
 #: web/templates/base/trackers.html:78
 msgid "To answer these questions we must first understand how applications are made; there are 2 possible scenarios:"
@@ -458,19 +458,19 @@ msgstr "Abychom mohli odpovědět na tyto otázky, musíme nejprve pochopit, jak
 
 #: web/templates/base/trackers.html:81
 msgid "In the first case the organization that owns the product subcontracts the application development to a third party company. The contract specifies what the application needs to perform and what technologies are employed to do so. Sometimes the subcontractor already has an application template that they re-use for each new application. In such a case all applications that are developed will include these trackers whether or not they are specified in the programming contract."
-msgstr "V prvním případě organizace, která vlastní produkt, zadá vývoj aplikace externí společnosti. Ve smlouvě je uvedeno, co má aplikace vykonávat a jaké technologie jsou k tomu použity. Někdy má již subdodavatel šablonu žádosti, kterou znovu používá pro každou novou žádost. V takovém případě budou všechny vyvíjené aplikace obsahovat tyto slídiče bez ohledu na to, zda jsou uvedeny ve smlouvě."
+msgstr "V prvním případě organizace, která vlastní produkt, zadá vývoj aplikace externí společnosti. Ve smlouvě je uvedeno, co má aplikace vykonávat a jaké technologie jsou k tomu použity. Někdy má již subdodavatel šablonu žádosti, kterou znovu používá pro každou novou žádost. V takovém případě budou všechny vyvíjené aplikace obsahovat tyto sledovací prvky bez ohledu na to, zda jsou uvedeny ve smlouvě."
 
 #: web/templates/base/trackers.html:84
 msgid "In the second case the organization that owns the product develops the application in-house. In that case, their own employees are in charge of deciding whether or not they want to include certain types of trackers."
-msgstr "Ve druhém případě vyvíjí aplikaci organizace, která je vlastníkem produktu, ve vlastní režii. V takovém případě o zařazení či nezařazení určitých typů slídičů rozhodují jejich vlastní zaměstnanci."
+msgstr "Ve druhém případě vyvíjí aplikaci organizace, která je vlastníkem produktu, ve vlastní režii. V takovém případě o zařazení či nezařazení určitých typů sledovacích prvků rozhodují jejich vlastní zaměstnanci."
 
 #: web/templates/base/understand.html:5 web/templates/base/understand.html:6
 msgid "Better understand what are trackers, permissions and what to do next"
-msgstr "Lépe pochopíte, co jsou to slídiče, oprávnění a co dělat dál"
+msgstr "Lépe pochopíte, co jsou to sledovací prvky, oprávnění a co dělat dál"
 
 #: web/templates/base/understand.html:27
 msgid "Know more about trackers and their impact on privacy"
-msgstr "Zjistěte více o slídičích a jejich vlivu na soukromí"
+msgstr "Zjistěte více o sledovacích prvcích a jejich vlivu na soukromí"
 
 #: web/templates/base/understand.html:31 web/templates/base/understand.html:45
 #: web/templates/base/understand.html:65
@@ -515,11 +515,11 @@ msgstr "Poslední hlášení"
 
 #: web/templates/snippets/reports_links.html:16
 msgid "No known trackers"
-msgstr "Žádné známé slídiče"
+msgstr "Žádné známé sledovací prvky"
 
 #: web/templates/snippets/reports_links.html:23
 msgid "Sorted by number of trackers"
-msgstr "Seřadit podle počtu slídičů"
+msgstr "Seřadit podle počtu sledovacích prvků"
 
 #: web/templates/snippets/reports_search.html:5
 msgid "Search a report"
@@ -568,7 +568,7 @@ msgstr "Nebyly nalezeny žádné výsledky."
 
 #: web/templates/snippets/reports_search_tpl.html:28
 msgid "tracker(s)"
-msgstr "slídiče(e)"
+msgstr "sledovací prvky"
 
 #: web/templates/snippets/reports_search_tpl.html:32
 msgid "permission(s)"

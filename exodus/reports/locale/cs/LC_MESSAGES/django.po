@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: exodus-privacy\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-22 21:51+0000\n"
-"PO-Revision-Date: 2025-07-27 13:00\n"
+"PO-Revision-Date: 2026-12-19 11:33\n"
 "Last-Translator: \n"
 "Language-Team: Czech\n"
 "Language: cs_CZ\n"
@@ -20,7 +20,7 @@ msgstr ""
 #: reports/templates/report_details.html:6
 #: reports/templates/report_details.html:7
 msgid "Known trackers, permissions and informations about this specific version of this application"
-msgstr "Známé slídiče, oprávnění a informace o této konkrétní verzi aplikace"
+msgstr "Známé sledovací prvky, oprávnění a informace o této konkrétní verzi aplikace"
 
 #: reports/templates/report_details.html:8
 #: reports/templates/report_details.html:9
@@ -36,10 +36,10 @@ msgstr "Předpona v úložišti:"
 #: reports/templates/reports_list.html:71
 msgid "tracker"
 msgid_plural "trackers"
-msgstr[0] "slídič"
-msgstr[1] "slídiče"
-msgstr[2] "slídičů"
-msgstr[3] "slídičů"
+msgstr[0] "sledovací prvek"
+msgstr[1] "sledovací prvky"
+msgstr[2] "sledovací prvků"
+msgstr[3] "sledovací prvků"
 
 #: reports/templates/report_details.html:48
 #: reports/templates/report_details.html:144
@@ -98,23 +98,23 @@ msgstr "Zobrazit na Google Play"
 #: reports/templates/report_details.html:113
 msgid "We have found <b>code signature</b> of the following tracker in the application:"
 msgid_plural "We have found <b>code signature</b> of the following trackers in the application:"
-msgstr[0] "V aplikaci jsme nalezli <b>podpis kódu</b> následujících slídičů:"
-msgstr[1] "V aplikaci jsme nalezli <b>podpis kódu</b> následujících slídičů:"
-msgstr[2] "V aplikaci jsme nalezli <b>podpis kódu</b> následujících slídičů:"
-msgstr[3] "V aplikaci jsme nalezli <b>podpis kódu</b> následujících slídičů:"
+msgstr[0] "V aplikaci jsme nalezli <b>podpis kódu</b> následujících sledovacích prvků:"
+msgstr[1] "V aplikaci jsme nalezli <b>podpis kódu</b> následujících sledovacích prvků:"
+msgstr[2] "V aplikaci jsme nalezli <b>podpis kódu</b> následujících sledovacích prvků:"
+msgstr[3] "V aplikaci jsme nalezli <b>podpis kódu</b> následujících sledovacích prvků:"
 
 #: reports/templates/report_details.html:129
 msgid "We have not found <b>code signature</b> of any tracker we know in the application."
-msgstr "V aplikaci jsme nenalezli žádný <b>podpis kódu</b> slídičů, který v aplikaci známe."
+msgstr "V aplikaci jsme nenalezli žádný <b>podpis kódu</b> sledovacích prvků, který v aplikaci známe."
 
 #: reports/templates/report_details.html:131
 #: reports/templates/report_details.html:205
 msgid "The application could contain tracker(s) we do not know yet."
-msgstr "Aplikace může obsahovat slídiče, o kterých ještě nevíme."
+msgstr "Aplikace může obsahovat sledovací prvky, o kterých ještě nevíme."
 
 #: reports/templates/report_details.html:134
 msgid "A tracker is a piece of software meant to collect data about you or your usages."
-msgstr "Slídič je část softwaru, který má shromažďovat data o vás nebo o vašem používání."
+msgstr "Sledovací prvek je část softwaru, který má shromažďovat data o vás nebo o vašem používání."
 
 #: reports/templates/report_details.html:135
 #: reports/templates/report_details.html:183
@@ -159,7 +159,7 @@ msgstr "Přečíst článek"
 
 #: reports/templates/report_details.html:202
 msgid "This report lists trackers signatures found by static analysis in this APK. This is not a proof of activity of these trackers."
-msgstr "Tato zpráva obsahuje seznam podpisů slídičů nalezených statickou analýzou v tomto souboru APK. Nejedná se o důkaz aktivity těchto slídičů."
+msgstr "Tato zpráva obsahuje seznam podpisů sledovacích prvků nalezených statickou analýzou v tomto souboru APK. Nejedná se o důkaz aktivity těchto sledovacích prvků."
 
 #: reports/templates/report_details.html:207
 msgid "If you have doubts about this report"
@@ -260,7 +260,7 @@ msgstr "Seznamy hlášení pro"
 #: reports/templates/reports_list.html:11
 #: reports/templates/reports_list.html:12
 msgid "All applications reports sorted by latest reports, number of trackers or no known trackers"
-msgstr "Všechna hlášení o aplikacích seřazené podle nejnovějších, počtu slídičů nebo bez známých slídičů"
+msgstr "Všechna hlášení o aplikacích seřazené podle nejnovějších, počtu sledovacích prvků nebo bez známých sledovacích prvků"
 
 #: reports/templates/reports_list.html:13
 #: reports/templates/reports_list.html:14
@@ -278,11 +278,11 @@ msgstr "Poslední hlášení"
 
 #: reports/templates/reports_list.html:40
 msgid "Sorted by number of trackers"
-msgstr "Seřadit podle počtu slídičů"
+msgstr "Seřadit podle počtu sledovacích prvků"
 
 #: reports/templates/reports_list.html:42
 msgid "No known trackers"
-msgstr "Žádné známé slídiče"
+msgstr "Žádné známé sledovací prvky"
 
 #: reports/views.py:34 reports/views.py:64
 msgid "Report does not exist"
