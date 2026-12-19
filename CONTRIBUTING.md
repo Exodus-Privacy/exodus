@@ -12,6 +12,10 @@ You can find our list of [issues](https://github.com/Exodus-Privacy/exodus/issue
 
 Please follow [Exodus Privacy's code of conduct](https://exodus-privacy.eu.org/en/page/who/)
 
+### No AI slop
+
+We refuse AI contributions.
+
 ### Tests
 
 You need to make sure your changes do not break the existing tests.
