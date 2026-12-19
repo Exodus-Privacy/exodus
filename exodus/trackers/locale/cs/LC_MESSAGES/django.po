@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: exodus-privacy\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-22 21:51+0000\n"
-"PO-Revision-Date: 2025-07-27 13:00\n"
+"PO-Revision-Date: 2026-12-19 11:33\n"
 "Last-Translator: \n"
 "Language-Team: Czech\n"
 "Language: cs_CZ\n"
@@ -27,7 +27,7 @@ msgstr "Musíte být zaregistrováni"
 #: trackers/templates/stats_details.html:17
 #: trackers/templates/stats_details.html:20
 msgid "Most frequent trackers"
-msgstr "Nejčastější slídiče"
+msgstr "Nejčastější sledovací prvky"
 
 #: trackers/templates/stats_details.html:6
 #: trackers/templates/stats_details.html:7
@@ -49,12 +49,12 @@ msgstr[3] "nalezeno v %(count)s aplikacích"
 #: trackers/templates/tracker_details.html:5
 #: trackers/templates/tracker_details.html:6
 msgid "Informations about this tracker"
-msgstr "Informace o tomto slídiči"
+msgstr "Informace o tomto sledovacím prvku"
 
 #: trackers/templates/tracker_details.html:7
 #: trackers/templates/tracker_details.html:8
 msgid "Tracker profile for"
-msgstr "Profil slídiče pro"
+msgstr "Profil sledovacího prvku pro"
 
 #: trackers/templates/tracker_details.html:30
 #, python-format
@@ -67,7 +67,7 @@ msgstr[3] "Přítomno v: <b>%(count)s aplikacích</b>"
 
 #: trackers/templates/tracker_details.html:38
 msgid "Tracker web page"
-msgstr "Webová stránka slídiče"
+msgstr "Webová stránka sledovacího prvku"
 
 #: trackers/templates/tracker_details.html:50
 msgid "Detection rules"
@@ -87,26 +87,26 @@ msgstr "Dokumentace"
 
 #: trackers/templates/tracker_details.html:72
 msgid "Latest reports with this tracker"
-msgstr "Poslední zprávy s tímto slídičem"
+msgstr "Poslední zprávy s tímto sledovacím prvkem"
 
 #: trackers/templates/trackers_list.html:4
 #: trackers/templates/trackers_list.html:5
 msgid "List of known trackers"
-msgstr "Seznam známých slídičů"
+msgstr "Seznam známých sledovacích prvků"
 
 #: trackers/templates/trackers_list.html:6
 #: trackers/templates/trackers_list.html:7
 #: trackers/templates/trackers_list.html:14
 msgid "Trackers"
-msgstr "Slídiče"
+msgstr "Sledovací prvky"
 
 #: trackers/templates/trackers_list.html:18
 msgid "known tracker"
 msgid_plural "known trackers"
-msgstr[0] "známý slídič"
-msgstr[1] "známé slídiče"
-msgstr[2] "známých slídičů"
-msgstr[3] "známých slídičů"
+msgstr[0] "známý sledovací prvek"
+msgstr[1] "známé sledovací prvky"
+msgstr[2] "známých sledovacích prvků"
+msgstr[3] "známých sledovacích prvků"
 
 #: trackers/templates/trackers_list.html:25
 msgid "Sorted by"
@@ -127,10 +127,10 @@ msgstr "Hledat podle názvu"
 
 #: trackers/templates/trackers_list.html:91
 msgid "No trackers are available"
-msgstr "Nejsou dostupné žádné slídiče"
+msgstr "Nejsou dostupné žádné sledovací prvky"
 
 #: trackers/views.py:26 trackers/views.py:37 trackers/views.py:53
 #: trackers/views.py:75
 msgid "Tracker does not exist"
-msgstr "Slídič neexistuje"
+msgstr "Sledovací prvek neexistuje"
 
