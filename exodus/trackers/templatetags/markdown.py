@@ -9,5 +9,5 @@ register = template.Library()
 @register.filter(name='markdown', is_safe=True)
 @stringfilter
 def markdown(value):
-    m = mistune.Markdown()
+    m = mistune.create_markdown()
     return m(value)
