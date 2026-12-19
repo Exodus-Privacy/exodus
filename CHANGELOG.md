@@ -7,6 +7,15 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 ## [Unreleased]
 
 
+## [1.34.0] - 2026-12-19
+
+- [Requirements] Drop Python 3.10 support
+- [Documentation] Add no AI policy in contributing.md
+- [Requirements] Upgrade celery to 5.4.0 by @pnu-s in #719
+- [Requirements] Update dependencies by @codeurimpulsif in #720
+- [Requirements] Switch to latest version of mistune by @Jean-BaptisteC in #717
+- [Languages] Update Cezch by @codeurimpulsif in #723
+
 ## [1.33.0] - 2026-09-13
 
 - [Documentation] Deprecate docker-compose and update documentation by @codeurimpulsif in #697
